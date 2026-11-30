@@ -1,17 +1,13 @@
-# Trabajo Práctico Integrador
+# Port Log - Sprint 1
 
-## Port Log - Sprint 3
+## Sprint
+
+Sprint 1: limpieza y análisis de infracciones de velocidad en movimientos portuarios.
 
 ## Objetivo
 
-Aplicar conocimientos de bases de datos relacionales (SQLAlchemy), versionado de datos (DVC) y búsqueda por similitud visual (ChromaDB) para profesionalizar el sistema portuario.
+Diagnosticar, limpiar y analizar el dataset de movimientos portuarios del Puerto Fluvial de Rosario, detectando infracciones de velocidad y generando conclusiones sobre la calidad de los datos.
 
-## Introducción y Contexto del problema
+## Introducción y contexto
 
-### Sprint 3 — Desarrollar
-
-El sistema ha crecido en volumen y complejidad. El equipo de desarrollo portuario necesita:
-
-1. **Persistencia estructurada**: pasar de CSVs a una base de datos relacional con ORM.
-2. **Auditoría de cambios**: poder rastrear qué versión del dataset se usó en cada análisis.
-3. **Identificación visual de buques**: dado que la OCR no siempre funciona bien, el sistema debe poder identificar un buque por similitud visual de su imagen, sin depender del texto.
+El dataset proviene de un sistema heredado con registros desde la década de 1990, con inconsistencias en fechas, horarios, matrículas y valores fuera de rango. Este trabajo forma parte de la materia Herramientas de Software y busca aplicar herramientas de versionado (git), limpieza de datos (pandas) y programación orientada a objetos sobre ese dataset.
